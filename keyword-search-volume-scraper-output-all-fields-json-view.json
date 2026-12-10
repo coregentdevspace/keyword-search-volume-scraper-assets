@@ -1,0 +1,2806 @@
+[
+  {
+    "keyword": "crm",
+    "country": "US",
+    "language": "en",
+    "status": "ok",
+    "searchVolume": 165000,
+    "volumeUpdatedAt": "2026-11-12T23:25:21.000Z",
+    "trendMonthly": 22,
+    "trendQuarterly": 22,
+    "trendYearly": 22,
+    "cpc": 40.65,
+    "competition": 0.29,
+    "competitionLevel": "LOW",
+    "lowTopOfPageBid": 8.79,
+    "highTopOfPageBid": 39.29,
+    "keywordDifficulty": 72,
+    "searchIntent": "commercial",
+    "secondaryIntents": [
+      "informational"
+    ],
+    "monthlySearches": [
+      {
+        "year": 2026,
+        "month": 10,
+        "searchVolume": 201000
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "searchVolume": 165000
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "searchVolume": 165000
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "searchVolume": 135000
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "searchVolume": 165000
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "searchVolume": 165000
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "searchVolume": 165000
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "searchVolume": 165000
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "searchVolume": 165000
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "searchVolume": 165000
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "searchVolume": 135000
+      },
+      {
+        "year": 2025,
+        "month": 11,
+        "searchVolume": 135000
+      }
+    ],
+    "aiSearchVolume": 38898,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 38898
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 46790
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 54707
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 41743
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 44629
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 44440
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 58010
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 62381
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 68032
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 69843
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 74345
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 80938
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  },
+  {
+    "keyword": "project management software",
+    "country": "US",
+    "language": "en",
+    "status": "ok",
+    "searchVolume": 201000,
+    "volumeUpdatedAt": "2026-11-21T16:20:33.000Z",
+    "trendMonthly": -45,
+    "trendQuarterly": 50,
+    "trendYearly": 307,
+    "cpc": 45.52,
+    "competition": 0.04,
+    "competitionLevel": "LOW",
+    "lowTopOfPageBid": 8.4,
+    "highTopOfPageBid": 53.22,
+    "keywordDifficulty": 58,
+    "searchIntent": "commercial",
+    "secondaryIntents": null,
+    "monthlySearches": [
+      {
+        "year": 2026,
+        "month": 10,
+        "searchVolume": 301000
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "searchVolume": 550000
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "searchVolume": 201000
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "searchVolume": 201000
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "searchVolume": 246000
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "searchVolume": 550000
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "searchVolume": 135000
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "searchVolume": 90500
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "searchVolume": 74000
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "searchVolume": 60500
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "searchVolume": 40500
+      },
+      {
+        "year": 2025,
+        "month": 11,
+        "searchVolume": 60500
+      }
+    ],
+    "aiSearchVolume": 1476,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 1476
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 1640
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 1788
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 1249
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 1271
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 1263
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 1674
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 1675
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 1828
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 1873
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 2181
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 2380
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  },
+  {
+    "keyword": "email marketing",
+    "country": "US",
+    "language": "en",
+    "status": "ok",
+    "searchVolume": 165000,
+    "volumeUpdatedAt": "2026-11-13T10:00:29.000Z",
+    "trendMonthly": -45,
+    "trendQuarterly": 82,
+    "trendYearly": 643,
+    "cpc": 71.73,
+    "competition": 0.04,
+    "competitionLevel": "LOW",
+    "lowTopOfPageBid": 17.15,
+    "highTopOfPageBid": 137.06,
+    "keywordDifficulty": 69,
+    "searchIntent": "commercial",
+    "secondaryIntents": null,
+    "monthlySearches": [
+      {
+        "year": 2026,
+        "month": 10,
+        "searchVolume": 246000
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "searchVolume": 450000
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "searchVolume": 135000
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "searchVolume": 135000
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "searchVolume": 201000
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "searchVolume": 450000
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "searchVolume": 74000
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "searchVolume": 27100
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "searchVolume": 14800
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "searchVolume": 14800
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "searchVolume": 12100
+      },
+      {
+        "year": 2025,
+        "month": 11,
+        "searchVolume": 18100
+      }
+    ],
+    "aiSearchVolume": 4296,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 4296
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 5143
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 5638
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 3928
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 4033
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 3735
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 5452
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 5770
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 6461
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 6193
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 6926
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 7895
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  },
+  {
+    "keyword": "standing desk",
+    "country": "US",
+    "language": "en",
+    "status": "ok",
+    "searchVolume": 135000,
+    "volumeUpdatedAt": "2026-12-10T20:28:45.000Z",
+    "trendMonthly": 22,
+    "trendQuarterly": 49,
+    "trendYearly": 49,
+    "cpc": 5.36,
+    "competition": 1,
+    "competitionLevel": "HIGH",
+    "lowTopOfPageBid": 0.86,
+    "highTopOfPageBid": 6.59,
+    "keywordDifficulty": 38,
+    "searchIntent": "transactional",
+    "secondaryIntents": null,
+    "monthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "searchVolume": 201000
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "searchVolume": 165000
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "searchVolume": 135000
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "searchVolume": 165000
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "searchVolume": 135000
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "searchVolume": 135000
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "searchVolume": 135000
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "searchVolume": 135000
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "searchVolume": 135000
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "searchVolume": 135000
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "searchVolume": 135000
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "searchVolume": 135000
+      }
+    ],
+    "aiSearchVolume": 12390,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 12390
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 15719
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 17004
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 11228
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 9257
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 8889
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 10466
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 10673
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 11532
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 11293
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 12499
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 13167
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  },
+  {
+    "keyword": "noise cancelling headphones",
+    "country": "US",
+    "language": "en",
+    "status": "ok",
+    "searchVolume": 165000,
+    "volumeUpdatedAt": "2026-11-22T08:03:50.000Z",
+    "trendMonthly": 49,
+    "trendQuarterly": 49,
+    "trendYearly": 22,
+    "cpc": 1.45,
+    "competition": 0.97,
+    "competitionLevel": "HIGH",
+    "lowTopOfPageBid": 0.41,
+    "highTopOfPageBid": 2.24,
+    "keywordDifficulty": 16,
+    "searchIntent": "transactional",
+    "secondaryIntents": null,
+    "monthlySearches": [
+      {
+        "year": 2026,
+        "month": 10,
+        "searchVolume": 201000
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "searchVolume": 135000
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "searchVolume": 135000
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "searchVolume": 110000
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "searchVolume": 201000
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "searchVolume": 135000
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "searchVolume": 135000
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "searchVolume": 135000
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "searchVolume": 135000
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "searchVolume": 165000
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "searchVolume": 246000
+      },
+      {
+        "year": 2025,
+        "month": 11,
+        "searchVolume": 201000
+      }
+    ],
+    "aiSearchVolume": 7204,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 7204
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 7745
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 9019
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 6590
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 7152
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 6733
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 8871
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 8773
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 10218
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 10093
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 10994
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 11663
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  },
+  {
+    "keyword": "best crm for small business",
+    "country": "US",
+    "language": "en",
+    "status": "ok",
+    "searchVolume": 3600,
+    "volumeUpdatedAt": "2026-11-21T02:16:41.000Z",
+    "trendMonthly": 0,
+    "trendQuarterly": 50,
+    "trendYearly": 128,
+    "cpc": 62.47,
+    "competition": 0.22,
+    "competitionLevel": "LOW",
+    "lowTopOfPageBid": 11.25,
+    "highTopOfPageBid": 90,
+    "keywordDifficulty": 40,
+    "searchIntent": "commercial",
+    "secondaryIntents": null,
+    "monthlySearches": [
+      {
+        "year": 2026,
+        "month": 10,
+        "searchVolume": 6600
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "searchVolume": 6600
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "searchVolume": 4400
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "searchVolume": 4400
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "searchVolume": 3600
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "searchVolume": 2900
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "searchVolume": 3600
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "searchVolume": 5400
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "searchVolume": 2900
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "searchVolume": 2900
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "searchVolume": 2400
+      },
+      {
+        "year": 2025,
+        "month": 11,
+        "searchVolume": 2400
+      }
+    ],
+    "aiSearchVolume": 240,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 240
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 273
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 285
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 164
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 149
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 154
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 197
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 240
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 283
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 366
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 456
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 531
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  },
+  {
+    "keyword": "keyword research tool",
+    "country": "US",
+    "language": "en",
+    "status": "ok",
+    "searchVolume": 3600,
+    "volumeUpdatedAt": "2026-11-21T07:28:04.000Z",
+    "trendMonthly": 24,
+    "trendQuarterly": 89,
+    "trendYearly": -18,
+    "cpc": 16.05,
+    "competition": 0.19,
+    "competitionLevel": "LOW",
+    "lowTopOfPageBid": 3.13,
+    "highTopOfPageBid": 21.29,
+    "keywordDifficulty": 81,
+    "searchIntent": "commercial",
+    "secondaryIntents": [
+      "informational"
+    ],
+    "monthlySearches": [
+      {
+        "year": 2026,
+        "month": 10,
+        "searchVolume": 3600
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "searchVolume": 2900
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "searchVolume": 1900
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "searchVolume": 4400
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "searchVolume": 3600
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "searchVolume": 5400
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "searchVolume": 4400
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "searchVolume": 6600
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "searchVolume": 3600
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "searchVolume": 2900
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "searchVolume": 2900
+      },
+      {
+        "year": 2025,
+        "month": 11,
+        "searchVolume": 3600
+      }
+    ],
+    "aiSearchVolume": 1093,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 1093
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 1269
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 1201
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 489
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 335
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 274
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 378
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 397
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 505
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 661
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 769
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 844
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  },
+  {
+    "keyword": "web scraping tools",
+    "country": "US",
+    "language": "en",
+    "status": "ok",
+    "searchVolume": 1600,
+    "volumeUpdatedAt": "2026-11-16T01:30:15.000Z",
+    "trendMonthly": -28,
+    "trendQuarterly": -28,
+    "trendYearly": -55,
+    "cpc": 12.56,
+    "competition": 0.21,
+    "competitionLevel": "LOW",
+    "lowTopOfPageBid": 3.3,
+    "highTopOfPageBid": 13.25,
+    "keywordDifficulty": 38,
+    "searchIntent": "informational",
+    "secondaryIntents": null,
+    "monthlySearches": [
+      {
+        "year": 2026,
+        "month": 10,
+        "searchVolume": 720
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "searchVolume": 1000
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "searchVolume": 1000
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "searchVolume": 1000
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "searchVolume": 880
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "searchVolume": 1000
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "searchVolume": 1300
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "searchVolume": 1900
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "searchVolume": 1300
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "searchVolume": 1900
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "searchVolume": 1900
+      },
+      {
+        "year": 2025,
+        "month": 11,
+        "searchVolume": 3600
+      }
+    ],
+    "aiSearchVolume": 138,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 138
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 127
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 110
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 63
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 53
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 56
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 86
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 116
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 139
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 149
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 172
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 187
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  },
+  {
+    "keyword": "invoice template",
+    "country": "US",
+    "language": "en",
+    "status": "ok",
+    "searchVolume": 90500,
+    "volumeUpdatedAt": "2026-12-10T21:11:20.000Z",
+    "trendMonthly": -18,
+    "trendQuarterly": 0,
+    "trendYearly": -18,
+    "cpc": 10.83,
+    "competition": 0.99,
+    "competitionLevel": "HIGH",
+    "lowTopOfPageBid": 3.36,
+    "highTopOfPageBid": 16.39,
+    "keywordDifficulty": 40,
+    "searchIntent": "informational",
+    "secondaryIntents": null,
+    "monthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "searchVolume": 74000
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "searchVolume": 90500
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "searchVolume": 74000
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "searchVolume": 90500
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "searchVolume": 90500
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "searchVolume": 90500
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "searchVolume": 90500
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "searchVolume": 110000
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "searchVolume": 110000
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "searchVolume": 90500
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "searchVolume": 90500
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "searchVolume": 90500
+      }
+    ],
+    "aiSearchVolume": 2082,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 2082
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 2451
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 2787
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 2010
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 1781
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 1725
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 2314
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 2301
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 2568
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 2226
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 2475
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 2690
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  },
+  {
+    "keyword": "mortgage calculator",
+    "country": "US",
+    "language": "en",
+    "status": "ok",
+    "searchVolume": 2240000,
+    "volumeUpdatedAt": "2026-11-17T23:58:14.000Z",
+    "trendMonthly": -18,
+    "trendQuarterly": -18,
+    "trendYearly": -33,
+    "cpc": 1.8,
+    "competition": 0.35,
+    "competitionLevel": "MEDIUM",
+    "lowTopOfPageBid": 0.06,
+    "highTopOfPageBid": 2.84,
+    "keywordDifficulty": 79,
+    "searchIntent": "informational",
+    "secondaryIntents": null,
+    "monthlySearches": [
+      {
+        "year": 2026,
+        "month": 10,
+        "searchVolume": 1830000
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "searchVolume": 2240000
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "searchVolume": 2240000
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "searchVolume": 2240000
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "searchVolume": 2240000
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "searchVolume": 2740000
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "searchVolume": 2740000
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "searchVolume": 2740000
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "searchVolume": 2740000
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "searchVolume": 2740000
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "searchVolume": 2240000
+      },
+      {
+        "year": 2025,
+        "month": 11,
+        "searchVolume": 2240000
+      }
+    ],
+    "aiSearchVolume": 2601,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 2601
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 2622
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 3005
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 2165
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 1878
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 1634
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 1981
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 2014
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 2268
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 2425
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 2882
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 3230
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  },
+  {
+    "keyword": "vegan protein powder",
+    "country": "US",
+    "language": "en",
+    "status": "ok",
+    "searchVolume": 60500,
+    "volumeUpdatedAt": "2026-11-13T18:39:06.000Z",
+    "trendMonthly": 0,
+    "trendQuarterly": -33,
+    "trendYearly": -55,
+    "cpc": 2.11,
+    "competition": 1,
+    "competitionLevel": "HIGH",
+    "lowTopOfPageBid": 0.5,
+    "highTopOfPageBid": 2.9,
+    "keywordDifficulty": 22,
+    "searchIntent": "transactional",
+    "secondaryIntents": null,
+    "monthlySearches": [
+      {
+        "year": 2026,
+        "month": 10,
+        "searchVolume": 27100
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "searchVolume": 27100
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "searchVolume": 40500
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "searchVolume": 49500
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "searchVolume": 49500
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "searchVolume": 49500
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "searchVolume": 60500
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "searchVolume": 74000
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "searchVolume": 74000
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "searchVolume": 90500
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "searchVolume": 60500
+      },
+      {
+        "year": 2025,
+        "month": 11,
+        "searchVolume": 49500
+      }
+    ],
+    "aiSearchVolume": 1635,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 1635
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 1737
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 1778
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 1151
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 850
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 651
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 851
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 1175
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 1456
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 1621
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 1811
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 2032
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  },
+  {
+    "keyword": "seo audit tool",
+    "country": "US",
+    "language": "en",
+    "status": "ok",
+    "searchVolume": 1600,
+    "volumeUpdatedAt": "2026-11-22T14:02:26.000Z",
+    "trendMonthly": 0,
+    "trendQuarterly": -18,
+    "trendYearly": -75,
+    "cpc": 28,
+    "competition": 0.14,
+    "competitionLevel": "LOW",
+    "lowTopOfPageBid": 6.22,
+    "highTopOfPageBid": 23.89,
+    "keywordDifficulty": 81,
+    "searchIntent": "commercial",
+    "secondaryIntents": null,
+    "monthlySearches": [
+      {
+        "year": 2026,
+        "month": 10,
+        "searchVolume": 720
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "searchVolume": 720
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "searchVolume": 880
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "searchVolume": 1600
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "searchVolume": 1600
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "searchVolume": 2400
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "searchVolume": 1900
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "searchVolume": 2400
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "searchVolume": 1600
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "searchVolume": 1300
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "searchVolume": 1600
+      },
+      {
+        "year": 2025,
+        "month": 11,
+        "searchVolume": 2900
+      }
+    ],
+    "aiSearchVolume": 231,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 231
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 279
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 308
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 140
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 113
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 66
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 90
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 98
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 127
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 146
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 154
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 179
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  },
+  {
+    "keyword": "home workout plan",
+    "country": "US",
+    "language": "en",
+    "status": "ok",
+    "searchVolume": 2400,
+    "volumeUpdatedAt": "2026-11-16T11:10:37.000Z",
+    "trendMonthly": -16,
+    "trendQuarterly": 0,
+    "trendYearly": -45,
+    "cpc": 2.69,
+    "competition": 0.53,
+    "competitionLevel": "MEDIUM",
+    "lowTopOfPageBid": 1.24,
+    "highTopOfPageBid": 5.5,
+    "keywordDifficulty": 61,
+    "searchIntent": "informational",
+    "secondaryIntents": null,
+    "monthlySearches": [
+      {
+        "year": 2026,
+        "month": 10,
+        "searchVolume": 1600
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "searchVolume": 1900
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "searchVolume": 1600
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "searchVolume": 1600
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "searchVolume": 1600
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "searchVolume": 1900
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "searchVolume": 2900
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "searchVolume": 2400
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "searchVolume": 2400
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "searchVolume": 4400
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "searchVolume": 2900
+      },
+      {
+        "year": 2025,
+        "month": 11,
+        "searchVolume": 2900
+      }
+    ],
+    "aiSearchVolume": 253,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 253
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 256
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 211
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 78
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 44
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 24
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 70
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 73
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 82
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 57
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 55
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 46
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  },
+  {
+    "keyword": "cheap flights to paris",
+    "country": "US",
+    "language": "en",
+    "status": "ok",
+    "searchVolume": 5400,
+    "volumeUpdatedAt": "2026-11-20T03:17:53.000Z",
+    "trendMonthly": -19,
+    "trendQuarterly": -19,
+    "trendYearly": -19,
+    "cpc": 2.4,
+    "competition": 0.61,
+    "competitionLevel": "MEDIUM",
+    "lowTopOfPageBid": 0.48,
+    "highTopOfPageBid": 1.95,
+    "keywordDifficulty": 2,
+    "searchIntent": "commercial",
+    "secondaryIntents": [
+      "transactional"
+    ],
+    "monthlySearches": [
+      {
+        "year": 2026,
+        "month": 10,
+        "searchVolume": 4400
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "searchVolume": 5400
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "searchVolume": 5400
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "searchVolume": 4400
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "searchVolume": 4400
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "searchVolume": 5400
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "searchVolume": 5400
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "searchVolume": 5400
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "searchVolume": 5400
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "searchVolume": 6600
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "searchVolume": 6600
+      },
+      {
+        "year": 2025,
+        "month": 11,
+        "searchVolume": 5400
+      }
+    ],
+    "aiSearchVolume": 74,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 74
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 45
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 34
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 33
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 19
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 22
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 65
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 66
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 57
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 12
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 9
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 11
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  },
+  {
+    "keyword": "air fryer recipes",
+    "country": "US",
+    "language": "en",
+    "status": "ok",
+    "searchVolume": 368000,
+    "volumeUpdatedAt": "2026-11-23T04:51:20.000Z",
+    "trendMonthly": -63,
+    "trendQuarterly": -55,
+    "trendYearly": 174,
+    "cpc": 0.24,
+    "competition": 0.06,
+    "competitionLevel": "LOW",
+    "lowTopOfPageBid": 0.04,
+    "highTopOfPageBid": 0.26,
+    "keywordDifficulty": 17,
+    "searchIntent": "informational",
+    "secondaryIntents": null,
+    "monthlySearches": [
+      {
+        "year": 2026,
+        "month": 10,
+        "searchVolume": 301000
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "searchVolume": 823000
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "searchVolume": 673000
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "searchVolume": 368000
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "searchVolume": 450000
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "searchVolume": 673000
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "searchVolume": 301000
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "searchVolume": 246000
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "searchVolume": 201000
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "searchVolume": 246000
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "searchVolume": 246000
+      },
+      {
+        "year": 2025,
+        "month": 11,
+        "searchVolume": 165000
+      }
+    ],
+    "aiSearchVolume": 1018,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 1018
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 1155
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 996
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 525
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 179
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 137
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 166
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 161
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 175
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 178
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 186
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 172
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  },
+  {
+    "keyword": "best running shoes for flat feet",
+    "country": "US",
+    "language": "en",
+    "status": "ok",
+    "searchVolume": 12100,
+    "volumeUpdatedAt": "2026-11-21T19:42:30.000Z",
+    "trendMonthly": 22,
+    "trendQuarterly": 22,
+    "trendYearly": 83,
+    "cpc": 0.99,
+    "competition": 0.84,
+    "competitionLevel": "HIGH",
+    "lowTopOfPageBid": 0.14,
+    "highTopOfPageBid": 1.16,
+    "keywordDifficulty": 6,
+    "searchIntent": "commercial",
+    "secondaryIntents": null,
+    "monthlySearches": [
+      {
+        "year": 2026,
+        "month": 10,
+        "searchVolume": 12100
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "searchVolume": 9900
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "searchVolume": 9900
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "searchVolume": 14800
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "searchVolume": 9900
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "searchVolume": 9900
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "searchVolume": 18100
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "searchVolume": 22200
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "searchVolume": 6600
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "searchVolume": 6600
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "searchVolume": 6600
+      },
+      {
+        "year": 2025,
+        "month": 11,
+        "searchVolume": 8100
+      }
+    ],
+    "aiSearchVolume": 132,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 132
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 153
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 156
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 113
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 95
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 101
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 154
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 155
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 157
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 136
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 157
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 171
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  },
+  {
+    "keyword": "best hiking boots for wide feet women",
+    "country": "US",
+    "language": "en",
+    "status": "ok",
+    "searchVolume": 480,
+    "volumeUpdatedAt": "2026-11-19T09:16:42.000Z",
+    "trendMonthly": 0,
+    "trendQuarterly": 0,
+    "trendYearly": 51,
+    "cpc": 2.32,
+    "competition": 1,
+    "competitionLevel": "HIGH",
+    "lowTopOfPageBid": 0.52,
+    "highTopOfPageBid": 2.63,
+    "keywordDifficulty": 5,
+    "searchIntent": "commercial",
+    "secondaryIntents": null,
+    "monthlySearches": [
+      {
+        "year": 2026,
+        "month": 10,
+        "searchVolume": 590
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "searchVolume": 590
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "searchVolume": 590
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "searchVolume": 590
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "searchVolume": 480
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "searchVolume": 590
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "searchVolume": 480
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "searchVolume": 590
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "searchVolume": 390
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "searchVolume": 390
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "searchVolume": 320
+      },
+      {
+        "year": 2025,
+        "month": 11,
+        "searchVolume": 390
+      }
+    ],
+    "aiSearchVolume": 15,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 15
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 21
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 20
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 9
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 5
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 12
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 17
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 18
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 13
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 6
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 3
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 9
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  },
+  {
+    "keyword": "vpn",
+    "country": "US",
+    "language": "en",
+    "status": "no_volume",
+    "searchVolume": null,
+    "volumeUpdatedAt": "2026-08-27T13:15:16.000Z",
+    "trendMonthly": 0,
+    "trendQuarterly": 0,
+    "trendYearly": 0,
+    "cpc": null,
+    "competition": null,
+    "competitionLevel": null,
+    "lowTopOfPageBid": null,
+    "highTopOfPageBid": null,
+    "keywordDifficulty": 77,
+    "searchIntent": "informational",
+    "secondaryIntents": null,
+    "monthlySearches": [
+      {
+        "year": 2026,
+        "month": 7,
+        "searchVolume": 0
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "searchVolume": 0
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "searchVolume": 0
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "searchVolume": 0
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "searchVolume": 0
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "searchVolume": 0
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "searchVolume": 0
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "searchVolume": 0
+      },
+      {
+        "year": 2025,
+        "month": 11,
+        "searchVolume": 0
+      },
+      {
+        "year": 2025,
+        "month": 10,
+        "searchVolume": 0
+      },
+      {
+        "year": 2025,
+        "month": 9,
+        "searchVolume": 0
+      },
+      {
+        "year": 2025,
+        "month": 8,
+        "searchVolume": 0
+      }
+    ],
+    "aiSearchVolume": 35962,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 35962
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 42383
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 48746
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 36844
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 39434
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 37534
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 49231
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 52703
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 57773
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 58147
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 58819
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 63571
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  },
+  {
+    "keyword": "how to export shopify products to csv",
+    "country": "US",
+    "language": "en",
+    "status": "no_data",
+    "searchVolume": null,
+    "volumeUpdatedAt": null,
+    "trendMonthly": null,
+    "trendQuarterly": null,
+    "trendYearly": null,
+    "cpc": null,
+    "competition": null,
+    "competitionLevel": null,
+    "lowTopOfPageBid": null,
+    "highTopOfPageBid": null,
+    "keywordDifficulty": null,
+    "searchIntent": null,
+    "secondaryIntents": null,
+    "monthlySearches": null,
+    "aiSearchVolume": 9,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 9
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 12
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 11
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 7
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 0
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 0
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 0
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 2
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 2
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 4
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 4
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 3
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  },
+  {
+    "keyword": "how to track brand mentions in chatgpt",
+    "country": "US",
+    "language": "en",
+    "status": "no_data",
+    "searchVolume": null,
+    "volumeUpdatedAt": null,
+    "trendMonthly": null,
+    "trendQuarterly": null,
+    "trendYearly": null,
+    "cpc": null,
+    "competition": null,
+    "competitionLevel": null,
+    "lowTopOfPageBid": null,
+    "highTopOfPageBid": null,
+    "keywordDifficulty": null,
+    "searchIntent": null,
+    "secondaryIntents": null,
+    "monthlySearches": null,
+    "aiSearchVolume": 5,
+    "aiMonthlySearches": [
+      {
+        "year": 2026,
+        "month": 11,
+        "aiSearchVolume": 5
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "aiSearchVolume": 4
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "aiSearchVolume": 1
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "aiSearchVolume": 0
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "aiSearchVolume": 0
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "aiSearchVolume": 0
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "aiSearchVolume": 0
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "aiSearchVolume": 0
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "aiSearchVolume": 0
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "aiSearchVolume": 0
+      },
+      {
+        "year": 2026,
+        "month": 1,
+        "aiSearchVolume": 0
+      },
+      {
+        "year": 2025,
+        "month": 12,
+        "aiSearchVolume": 0
+      }
+    ],
+    "volumeSource": "dataforseo_labs",
+    "error": null
+  }
+]
